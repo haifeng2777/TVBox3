@@ -2,7 +2,7 @@
 
 
 {
-	"spider": "https://jihulab.com/yoursmile77/TVBox/-/raw/master/Yoursmile.jar;md5;c6aaf6a9498e1e1d07126779c687bdd8",
+	"spider": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/haifeng2777/TVBox3/refs/heads/main/jar/Yoursmile8.jar;md5;ab94379331e6c8b9611a8ef63e8c26f6",
 
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
 
@@ -10,6 +10,16 @@
 	"wallpaper": "https://深色壁纸.xxooo.cf/",
 
 	"sites":[
+
+   {
+      "key": "瓜子-py",
+      "name": "瓜子-py",
+      "type": 3,
+      "api": "https://dl.kstore.dev/download/3027/py/%E7%93%9C%E5%AD%90.py"
+    },
+
+
+
     {
       "key": "爱听音乐",
       "name": "爱听 • 音乐",
