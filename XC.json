@@ -2,7 +2,7 @@
 
 
 {
-	"spider": "https://cdn.gh-proxy.org/https://raw.githubusercontent.com/haifeng2777/TVBox3/refs/heads/main/jar/Yoursmile8.jar;md5;ab94379331e6c8b9611a8ef63e8c26f6",
+	"spider": "https://jihulab.com/yoursmile66/TVBox/-/raw/main/Yoursmile.jar;md5;2fe20a9210f68dec7863a0b31a2b85d4",
 
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
 
@@ -153,7 +153,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "ext": "Guazi",
-      "jar": "https://file.icve.com.cn/file_doc/81/326/14751AFEF3EF30B1AFFFA398F1E9D961.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png"
     },
     {
       "key": "天天",
